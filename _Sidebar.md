@@ -3,3 +3,4 @@
 * [**Download the firmware**](https://github.com/UnaPibaGeek/thebicho/wiki/Download-the-firmware)  
   * [Connect The Bicho to PicKit3](https://github.com/UnaPibaGeek/thebicho/wiki/Connect-The-Bicho-to-the-PicKit3)  
   * [Write the firmware](https://github.com/UnaPibaGeek/thebicho/wiki/Write-the-firmware)  
+* [Load an attack template](https://github.com/UnaPibaGeek/thebicho/wiki/Load-an-attack-template)  
