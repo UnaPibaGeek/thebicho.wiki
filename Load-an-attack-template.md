@@ -1,3 +1,7 @@
-After you have acquired a Bicho ready-to-use or you have made your own The Bicho's board and download the firmware, you have to load on it an attack template. This is those CAN frames you want to remotely inject into the CAN bus. 
+What is an attack template? An attack template is composed by the CAN frames that you want to inject into the CAN bus and some other settings of advanced features supported by The Bicho. 
 
-For this step you will have to use our "Car Backdoor Maker" software, available on github: 
+On The Bicho board you have an USB interface, it will be used for loading the attack template to The Bicho. 
+Follow the next steps:
+
+* [Switch to programming-mode](https://github.com/UnaPibaGeek/thebicho/wiki/Programming-mode)  
+* [Use CBM software](https://github.com/UnaPibaGeek/thebicho/wiki/CBM-software)
