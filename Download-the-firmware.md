@@ -1,4 +1,3 @@
-If you have adquired a Bicho ready-to-use you can skip this step.  
+If you have acquired a Bicho ready-to-use you can _skip_ this step.  
 
-Inside the firmware folder you have the .hex file ready to load into the PIC18F2580 (The Bicho's main microcontroller). 
-For PIC programming you will need to buy the PicKit3 from Microchip and to download the software MPLAB. 
+Inside the [firmware](https://github.com/UnaPibaGeek/thebicho/tree/master/firmware) folder of The Bicho's github you have the .hex file ready to write in the PIC18F2580 memory (The Bicho's main microcontroller). For PIC programming you will need to buy the [PicKit3](http://www.microchip.com/Developmenttools/ProductDetails.aspx?PartNO=PG164130) from Microchip and download the software [MPLAB IPE](http://microchipdeveloper.com/ipe:installation). 
