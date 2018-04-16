@@ -1,0 +1,1 @@
+On The Bicho board, next to the DIP-Switch, you have 5 pins for firmware programming.
