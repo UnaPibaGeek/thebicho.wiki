@@ -1,4 +1,4 @@
-Inside the hardware-schematics folder of The Bicho's github you will find the-bicho.SchDoc file for reading the schematics with Altium Designer software. With that you can make your own Bicho.  
+Inside the hardware-schematics folder of The Bicho's github you will find _the-bicho.SchDoc_ file for reading the schematics with Altium Designer software. With that you can make your own Bicho.  
 
 <p align="center">
   <img src="http://www.semecayounexploit.com/CBM-THEBICHO/schematics_v3.PNG" />
