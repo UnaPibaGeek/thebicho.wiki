@@ -5,3 +5,4 @@
   * [Write the firmware](https://github.com/UnaPibaGeek/thebicho/wiki/Write-the-firmware)  
 * [**Load an attack template**](https://github.com/UnaPibaGeek/thebicho/wiki/Load-an-attack-template)  
 * [**Backdoor a car**](https://github.com/UnaPibaGeek/thebicho/wiki/Backdoor-a-car)  
+  * [Hacking-mode](https://github.com/UnaPibaGeek/thebicho/wiki/Hacking-mode)  
