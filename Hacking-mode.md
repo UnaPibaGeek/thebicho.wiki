@@ -1,0 +1,1 @@
+First, make sure that the dips of the switch are up, that means in "hacking-mode":
