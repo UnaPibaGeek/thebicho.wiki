@@ -1,0 +1,1 @@
+Put one SIM card into the SIM slot of the SIM800L module, you will send the SMS commands to that tel-number.
