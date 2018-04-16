@@ -1,1 +1,3 @@
-On The Bicho board, next to the DIP-Switch, you have 5 pins for firmware programming.
+On The Bicho board, next to the DIP-Switch, you have 5 pins for firmware programming/update.
+
+Please, connect the PicKit3 to the USB port of your computer where you have the MPLAB IPE software, and after that, connect The Bicho to the PicKit3 as you can see in the next picture: 
