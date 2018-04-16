@@ -7,4 +7,4 @@
 * [**Backdoor a car**](https://github.com/UnaPibaGeek/thebicho/wiki/Backdoor-a-car)  
   * [Hacking-mode](https://github.com/UnaPibaGeek/thebicho/wiki/Hacking-mode)  
   * [Put the SIMcard](https://github.com/UnaPibaGeek/thebicho/wiki/Put-the-SIMcard)  
-  * [Connect to the ODB-II port] (https://github.com/UnaPibaGeek/thebicho/wiki/Connect-to-the-OBD-II-port)  
+  * [Connect to the ODB-II port](https://github.com/UnaPibaGeek/thebicho/wiki/Connect-to-the-OBD-II-port)  
