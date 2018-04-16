@@ -1,1 +1,1 @@
-After you have connected The Bicho to the PicKit3, just load the .hex firmware file in the MPLAB and write it on the PIC EEPROM!.
+EDIT
