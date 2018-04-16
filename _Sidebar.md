@@ -4,6 +4,7 @@
   * [Connect The Bicho to PicKit3](https://github.com/UnaPibaGeek/thebicho/wiki/Connect-The-Bicho-to-the-PicKit3)  
   * [Write the firmware](https://github.com/UnaPibaGeek/thebicho/wiki/Write-the-firmware)  
 * [**Load an attack template**](https://github.com/UnaPibaGeek/thebicho/wiki/Load-an-attack-template)  
+  *[Programming-mode](https://github.com/UnaPibaGeek/thebicho/wiki/Programming-mode)  
 * [**Backdoor a car**](https://github.com/UnaPibaGeek/thebicho/wiki/Backdoor-a-car)  
   * [Hacking-mode](https://github.com/UnaPibaGeek/thebicho/wiki/Hacking-mode)  
   * [Put the SIMcard](https://github.com/UnaPibaGeek/thebicho/wiki/Put-the-SIMcard)  
