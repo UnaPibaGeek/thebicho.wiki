@@ -1,4 +1,4 @@
-What is an attack template? An attack template is composed by the CAN frames that you want to inject into the CAN bus, and some other settings of advanced features supported by The Bicho. 
+What is an attack template? An attack template is composed by the CAN frames that you want to inject into the CAN bus, their respective SMS commands to activate them, and some other settings of advanced features supported by The Bicho. 
 
 On The Bicho board you have an USB interface, it will be used for loading the attack template into The Bicho memory.  
 
