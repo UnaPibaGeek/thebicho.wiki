@@ -4,7 +4,6 @@ By backdooring a car with The Bicho you will able to remotely control that car f
 
 In this wiki you will find the following useful documentation:
 
-* [**Home**](https://github.com/UnaPibaGeek/thebicho/wiki)  
 * [**Get The Bicho hardware**](https://github.com/UnaPibaGeek/thebicho/wiki/Getting-The-Bicho-hardware)  
 * [**Download the firmware**](https://github.com/UnaPibaGeek/thebicho/wiki/Download-the-firmware)  
   * [Connect The Bicho to PicKit3](https://github.com/UnaPibaGeek/thebicho/wiki/Connect-The-Bicho-to-the-PicKit3)  
