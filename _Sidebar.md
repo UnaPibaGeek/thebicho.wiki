@@ -11,3 +11,4 @@
   * [Put the SIMcard](https://github.com/UnaPibaGeek/thebicho/wiki/Put-the-SIMcard)  
   * [Connect to the ODB-II port](https://github.com/UnaPibaGeek/thebicho/wiki/Connect-to-the-OBD-II-port)  
   * [Wait for ready signal](https://github.com/UnaPibaGeek/thebicho/wiki/Wait-for-ready-signal)  
+* [**Firmware updates**](https://github.com/UnaPibaGeek/thebicho/wiki/Firmware-updates)
