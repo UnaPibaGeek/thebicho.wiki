@@ -1,1 +1,1 @@
-EDIT
+Please, open the MPLAB IPE software and select the microcontroller PIC18F2580 in the "Device" listbox and the PicKit3 in the "Tool" listbox. After that, press "Connect". 
