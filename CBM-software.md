@@ -1,1 +1,3 @@
 The Car Backdoor Maker (CBM) is our software for making attack templates and programming The Bicho. It's available on github: [https://github.com/UnaPibaGeek/CBM](https://github.com/UnaPibaGeek/CBM) and has its own [documentation](https://github.com/UnaPibaGeek/CBM/wiki/) for installing and usage.
+
+After making your attack template and load it in your Bicho, you can continue learning in the next section: [How to backdoor a car](https://github.com/UnaPibaGeek/thebicho/wiki/Backdoor-a-car).
