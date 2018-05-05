@@ -4,7 +4,7 @@ Please, open the MPLAB IPE software and select the microcontroller PIC18F2580 in
   <img src="http://www.semecayounexploit.com/CBM-THEBICHO/thebicho-firmware1b.png" />
 </p>
 
-Now, look for the .hex file that you've downloaded from the firmware folder of this github repository.  
+Now, look for the .hex file that you've downloaded from the firmware folder of this github repository.
 For that, press "Browse" button for the "Source" input and select it.
 
 <p align="center">
